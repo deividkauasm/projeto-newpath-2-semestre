@@ -75,18 +75,3 @@ Instituição brasileira de ensino da língua inglesa com foco em metodologias i
 **Acessar:** [iot/README.md](iot/README.md)
 
 ---
-
-## 📅 Entrega Final
-
-**Data:** 29/11/2026
-
-Itens de entrega:
-1. **Arquivo PDF:** Resumo executivo, integrantes, links do GitHub e do vídeo
-2. **GitHub (este repositório):** Documentação técnica, planilhas de orçamento, código IoT, topologias e evidências
-3. **Vídeo:** Apresentação final do projeto completo
-
----
-
-## ⚠️ Aviso de Privacidade
-
-Este repositório é público. Nomes pessoais, RAs e documentos identificáveis dos integrantes não estão expostos neste repositório e constam apenas no PDF oficial enviado ao professor.
